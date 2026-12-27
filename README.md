@@ -26,7 +26,7 @@ Keep this file private and do not commit it. Run `python ai.py`.
 
 ## Usage
 
-Ask a question, request the time in a timezone, or try an image description. The external services require internet access and may change. The current Gradio setup creates a public share link; use a private local session for sensitive data.
+Ask a question, request the time in a timezone, or try an image description. The external services require internet access and may change. The Gradio UI runs locally by default. Avoid sharing credentials or sensitive information in prompts.
 
 ## Project status
 
